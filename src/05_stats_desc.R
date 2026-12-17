@@ -15,3 +15,4 @@ ggplot(df, aes(x = AGE)) +
     x = "Âge",
     y = "Effectif"
   )
+

@@ -1,4 +1,7 @@
 ---
+bibliography: refs.bib
+citeproc: false
+nocite: "@*"
 format:
   typst:
     papersize: a4
@@ -35,13 +38,15 @@ source("../src/04_import_fichier_nettoye.R")
 ```
 
 
-## Introduction
+## Introduction  {.unnumbered}
 
-```{=typst}
-#lorem(100)
-```
+- Je trouve un angle d'approche du sujet
+- Je cite des éléments de la bibliographie pour savoir ce qui a déjà été fait
+
+Comme le spécifie cet article [@prospect_theory], la Prospect Theory c'est cool.
 
 {{< pagebreak >}}
+
 
 ## Partie 1
 
@@ -57,3 +62,20 @@ ggplot(df, aes(x = AGE)) +
     y = "Effectif"
   )
 ```
+
+{{< pagebreak >}}
+
+
+## Partie 2
+
+### Sous partie 2.1
+
+
+### Sous partie 2.2
+
+
+{{< pagebreak >}}
+
+## Conclusion {.unnumbered}
+
+{{< pagebreak >}}

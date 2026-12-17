@@ -2,35 +2,49 @@
 
 Modèle de dépôt git pour le projet statistique de première année (ENSAI).
 
-## Environnement de travail
 
-### 1. Initialiser l'environnement
+## Outils nécessaires
 
-```r
-# Créer l'environnement de travail
-renv::init()
+- **R** (version 4.6 )
+- **RStudio** (ou Positron)
+- **Packages renv** : gestion d'environnement
+- **Quarto** : pour la génération de vos rapports reproductibles
 
-# Activer les librairies et configurer le projet
-source("src/01_initialisation.R")
-```
 
-### 2. Ajouter un nouveau package
+## Structure du projet
+
+- `doc/` : rapport de projet généré avec Quarto
+- `presentation/` : slides générées avec Quarto
+- `src/` : scripts R de traitement
+- `suivi/` : pour gérer votre liste de tâches
+- `renv.lock` : pour figer les versions des packages
+
+
+## Lancement rapide
+
+- `renv::init()` : initialiser l'environnement
+- `src/01_initialisation.R` : activer les librairies et configurer le projet
+- `src/02_import_fichier_brut.R` : importer les données
+- `src/03_nettoyage.R` : nettoyer les données
+  - Si vous souhaitez exporter le fichier nettoyé, renseignez votre bucket et un nom de fichier
+
+### Générer le rapport
+
+- `quarto render doc/rapport.qmd`
+
+Le fichier *model.typ* contient du code natif *typst* pour générer la page de garde et la table des matières. Il n'est à priori pas nécessaire de le modifier.
+
+Le fichier *refs.bib* permet de lister les éléments de la bibliographie.
+
+## Contribuer au projet
+
+### Ajouter un nouveau package
 
 Si vous avez besoin d'une librairie supplémentaire :
 
-1. Ajoutez `library("<nom_du_package>")` dans *src/01_initialisation.R*
-2. Dans la console, lancez : `renv::snapshot()` (choisissez l'option pour installer le package)
-3. Relancez `source("src/01_initialisation.R")` pour vérifier que tout fonctionne
+1. Ajoutez `library(nom_du_package)` dans `src/01_initialisation.R`.
+2. Dans la console, lancez : `renv::snapshot()` (choisissez l'option pour installer le package).
+3. Relancez `source("src/01_initialisation.R")`.
 
-## 🔄 Workflow de travail
-* **Données** : Ne modifiez jamais rien dans `data/raw/`.
-* **Import** : Lancez `source("src/02_import.R")` pour récupérer les données.
-* **Analyse** : Travaillez dans les scripts de `src/`.
-* **Résultats** : Vos graphiques et tableaux iront dans `output/`.
 
-## 📂 Structure du projet
-* `data/raw/` : Données brutes (lecture seule).
-* `data/processed/` : Données nettoyées et prêtes pour l'analyse.
-* `src/` : Scripts R de l'analyse.
-* `output/` : Résultats (figures et tableaux).
-* `docs/` : Documentation complémentaire.
+

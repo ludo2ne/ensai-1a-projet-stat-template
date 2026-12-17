@@ -9,7 +9,7 @@ S3_INPUT_FILE_PATH <- "diffusion/ENSAI/Stats/pisa_fr.csv"
 
 # Importation des données
 df <- aws.s3::s3read_using(
-  FUN = readr::read_csv,
+  FUN = readr::read_csv2,
   object = S3_INPUT_FILE_PATH,
   bucket = BUCKET_NAME,
   locale = readr::locale(decimal_mark = ","),
