@@ -56,5 +56,6 @@ src/*.dll
 
 # Fichiers générés par Quarto
 .quarto/
+*_files/
 *.pdf
 *.html

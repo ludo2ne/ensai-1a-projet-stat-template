@@ -19,13 +19,11 @@ format:
 ---
 
 
-## :dart: Objectives
+## 🎯 Objectives
 
 ::: {.callout-tip}
 [Documentation](https://quarto.org/docs/presentations/revealjs/)
 :::
-
-
 
 - [ ] Create a slideshow
 - [ ] Use the Speaker View (shortcut : S)
@@ -220,7 +218,7 @@ Big Text
 
 Use class `.r-stretch` with your image to automatically adapt image size.
 
-![](./img/ensai_logo.png){.r-stretch}
+![](../doc/img/ensai_logo.png){.r-stretch}
 
 
 ## Animation

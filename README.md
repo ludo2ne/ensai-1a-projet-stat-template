@@ -22,7 +22,7 @@ Modèle de dépôt git pour le projet statistique de première année (ENSAI).
 
 ## Lancement rapide
 
-- `renv::init()` : initialiser l'environnement
+- `renv::restore()` : télécharger et installer toutes les librairies du *renv.lock*
 - `src/01_initialisation.R` : activer les librairies et configurer le projet
 - `src/02_import_fichier_brut.R` : importer les données
 - `src/03_nettoyage.R` : nettoyer les données
@@ -35,6 +35,10 @@ Modèle de dépôt git pour le projet statistique de première année (ENSAI).
 Le fichier *model.typ* contient du code natif *typst* pour générer la page de garde et la table des matières. Il n'est à priori pas nécessaire de le modifier.
 
 Le fichier *refs.bib* permet de lister les éléments de la bibliographie.
+
+### Générer la présentation
+
+- `quarto render presentation/slide.qmd`
 
 ## Contribuer au projet
 
